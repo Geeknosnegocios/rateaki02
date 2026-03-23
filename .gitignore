@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+google-credentials.json
+dist/
+build/
+*.log
+.DS_Store
+coverage/
+.next/
+logs/
+tmp/
+.vscode/
+.idea/
+*.swp
