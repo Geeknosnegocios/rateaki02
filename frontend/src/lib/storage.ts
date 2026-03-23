@@ -29,6 +29,7 @@ class StorageManager {
   /**
    * Obtém um valor do localStorage
    */
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   get(key: string): any {
     try {
       const item = localStorage.getItem(key);
@@ -42,6 +43,7 @@ class StorageManager {
   /**
    * Define um valor no localStorage
    */
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   set(key: string, value: any): void {
     try {
       localStorage.setItem(key, JSON.stringify(value));

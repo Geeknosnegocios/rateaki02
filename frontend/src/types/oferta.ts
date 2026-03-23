@@ -21,6 +21,7 @@ export interface Oferta {
   tags?: string[];
   linguagem: 'pt_BR' | 'en_US' | 'es_ES' | 'fr_FR';
   links: string[];
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   metricas?: any;
   vsl?: string;
   vslDescricao?: string;

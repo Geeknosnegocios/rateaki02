@@ -10,7 +10,7 @@ export const formatLabel = (text: string | undefined | null): string => {
     if (!text) return '';
 
     // Substituir underscores por espaços
-    let formatted = text.replace(/_/g, ' ');
+    const formatted = text.replace(/_/g, ' ');
 
     // Opcional: Capitalizar a primeira letra de cada palavra para labels mais bonitas
     // Se o usuário preferir manter como está, apenas removemos o underscore

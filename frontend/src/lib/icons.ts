@@ -18,6 +18,7 @@ export function getLucideIconByName(name?: string): LucideIcon {
   const candidateNames = [name, toPascalCase(name)];
 
   for (const key of candidateNames) {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const Icon = (LucideIcons as any)[key] as LucideIcon | undefined;
     if (Icon) return Icon;
   }

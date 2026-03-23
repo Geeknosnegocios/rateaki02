@@ -124,7 +124,7 @@ export function extractPathFromUrl(url: string): string | null {
     // Formato: https://PROJECT.supabase.co/storage/v1/object/public/BUCKET/PATH
     const parts = urlObj.pathname.split('/public/');
     if (parts.length === 2) {
-      const [bucket, ...pathParts] = parts[1].split('/');
+      const [, ...pathParts] = parts[1].split('/');
       return pathParts.join('/');
     }
     return null;
