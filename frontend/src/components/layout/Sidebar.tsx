@@ -308,11 +308,11 @@ export const Sidebar: React.FC = () => {
           <SectionLabel label="Início" collapsed={collapsed} />
           <ul className="space-y-1">
             <NavItem
-              href="/"
+              href="/dashboard"
               icon={Home}
               label="Dashboard"
               collapsed={collapsed}
-              isActive={pathname === '/'}
+              isActive={pathname === '/dashboard'}
             />
             <NavItem
               href="/ofertas-recentes"
